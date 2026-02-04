@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+}
+.container {
+    width: 1300px;
+    margin: 0 auto;
+    background-color: #F3D7B7;
+    width: 2040px;
+    height: 800px;
+}
+.white {
+    background-color: #F3D7B7;
+    width: 2040px;
+    height: 800px;
+}
+
+nav {
+    display: flex;
+    align-items: center;justify-content: space-around;
+    height: 80px;
+}
+
+.ota {
+    display: flex;
+    justify-content: center;
+    margin-right: 100px;
+    gap: 40px;
+    margin-top: 20px;
+    color: black;
+}
+
+.ota a {
+    color: #000000;
+}
+
+.dada {
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+.soz {
+    margin-top: 100px;
+    margin-left: 50px;
+    margin-left: 200px;
+}
+
+.mayda {
+    margin-top: 50px;
+    margin-left: 200px;
+    color: #000000;
+}
+
+.btn {
+    width: 150px;
+    height: 50px;
+    background-color: #0A775F;
+    border-radius: 20px;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.coin {
+    bottom: 200px;
+    z-index: 5;
+    position: relative;
+    left: 80px;
+    animation-name: coin;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes coin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+.wsws{
+    margin-top: 100px;
+}
+.rasm {
+    width: 371px;
+    height: 364px;
+    margin-top: 100px;
+}
+.grey {
+    color: grey;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+.ee {
+    font-size: 40px;
+}
+
+.otajon {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    margin-top: 400px;
+}
+
+.bir {
+    margin-bottom:  100px;
+}
+.chokolate{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #C99B67;
+    width: 2040px;
+    height: 780px;
+    margin-top: 1000px;
+    gap: 400px;
+}
+.sozelo{
+    color: white;
+    font-size: 20px;
+    margin-top: 50px;
+    position: relative;
+    left: 00px;
+}
+.didi{
+    position: relative;
+    left: 00px;
+    font-size: 50px;
+    color: white;
+    margin-top: 00px;
+}
+.position{
+    position: relative;
+    right: 100px;
+    width: 552px;
+    height: 522px;
+    bottom: 200px;
+}
+.otashka{
+    display: flex;
+    justify-content: center;
+}
+   
+.ohiri {
+    width: 2040px;
+    height: 160px;
+    background-color: #F3D7B7;
+}
+.ota {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+    color: black;
+}
+.wwww{
+    margin-top: 70px;
+}
+.bata{
+    display: flex;
+    justify-content: end;
+    position: relative;
+    right: 50px;
+    bottom: 70px;
+    gap: 70px;
+}
+
